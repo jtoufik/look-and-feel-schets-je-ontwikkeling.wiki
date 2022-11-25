@@ -20,4 +20,6 @@ Hier heb ik nu van een schematische vorm een metaforische schets gemaakt waarbij
 
 # 4. Een idee uitwerken (convergeren)
 
+Ik heb ik gebruik gemaakt van een luchtballon die stijgt langs de rotsen van grote bergen met als eindbestemming om als "pro front-end developer" te eindigen.
+
 ![image](https://user-images.githubusercontent.com/112856590/203967127-46a7d5e1-9554-4887-b918-a18d0559f8ac.png)
